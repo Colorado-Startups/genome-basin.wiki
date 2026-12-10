@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/genome-basin-512.png" alt="Genome Basin crest: a dawn unicorn" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/genome-basin-512.png" alt="Genome Basin crest: a dawn unicorn" width="96">
 
 # Genome Basin Wiki
 
