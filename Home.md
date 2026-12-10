@@ -48,3 +48,12 @@ flowchart LR
 | `P3` | `Ideas` | [`#5`](https://github.com/Colorado-Startups/genome-basin/issues/5), [`#6`](https://github.com/Colorado-Startups/genome-basin/issues/6) | Test `/mcp` in desktop AI apps; add local startup events & investors |
 | `P0`/`P1` | `Done` | [`#7`](https://github.com/Colorado-Startups/genome-basin/issues/7) / [`#8`](https://github.com/Colorado-Startups/genome-basin/pull/8) / [`#10`](https://github.com/Colorado-Startups/genome-basin/pull/10) / [`#11`](https://github.com/Colorado-Startups/genome-basin/pull/11) / [`#1`](https://github.com/Colorado-Startups/genome-basin/issues/1) | Live `genomebasin.co` launch + 8-road `76 sq mi` sync + Wave 3A OSS parity |
 | Board | Live | [`Project #24`](https://github.com/orgs/Colorado-Startups/projects/24) | Complete prioritized backlog |
+
+## 🤝 Attribution & Region Games Sync
+
+> Built jointly by Colorado Startups and Colorado Compute.
+
+| Metric | State | Tracker |
+| --- | --- | --- |
+| Region Games Hub | `Genome Basin` ranked live #1 to #6 on `coloradostartups.org` (`website#234`, `ce462ef`) | [`Project #24`](https://github.com/orgs/Colorado-Startups/projects/24) |
+| Co-Brand & Site | `genomebasin.co` synchronized with `/regions/genome-basin/` | [Issues](https://github.com/Colorado-Startups/genome-basin/issues) |
