@@ -9,12 +9,12 @@ flowchart LR
   DATA["data/*.json (CC0 1.0)<br/>cs-regions · anchors · orgs · map-loop"] --> ASTRO["Astro 7 Static Site<br/>+ Worker /mcp (10 tools)"]
   CS["coloradostartups.org<br/>daily sync-cs-data.yml"] -.-> DATA
   ASTRO --> GB
-  GB --> RG["#6 of 6 Colorado Startups Regions"]
+  GB --> RG["#2 of 6 Colorado Startups Regions"]
 ```
 
 [![Map of Genome Basin](https://coloradostartups.org/maps/genome-basin.svg)](https://coloradostartups.org/regions/genome-basin/)
 
-## 📊 KPIs & Live Rank (`#6 of 6`)
+## 📊 KPIs & Live Rank (`#2 of 6`)
 
 | Metric | Value | Source |
 | --- | --- | --- |
@@ -22,8 +22,8 @@ flowchart LR
 | Legacy Redirect | `biosciencebasin.co` (apex & `www`) -> HTTP/2 `301` preserving path/query | Live verified |
 | Footprint & Loop | `95 sq mi` (`1x` Silicon Valley, `14.6 mi` span, `8` roads) `▇▇▇▇▇▇▇▇▇▇` | [`website#256`](https://github.com/Colorado-Startups/website/pull/256) / [`genome-basin#13`](https://github.com/Colorado-Startups/genome-basin/pull/13) |
 | Boundary Roads | `I-70 · I-225 · I-25 · US-285 · CO-95 · W Colfax Ave (I-70 Bus) · Broadway · Brighton Blvd` | `data/map-loop.json` |
-| Core & Nearby Cities | Core: `Aurora`, `Glendale`, `Cherry Hills Village` · Nearby: `Sheridan`, `Commerce City` | `data/cs-regions.json` |
-| 4-Way Tally | `0` Startups (honest nominate CTA) · `0` Investors · `0` Events · `3` Resources (`3` pts) | Live `/data/cs-regions.json` |
+| Core & Nearby Cities | Core: `Denver` (split-metro), `Aurora`, `Glendale`, `Cherry Hills Village` · Nearby: `Sheridan`, `Commerce City` | `coloradostartups.org/data/cs-regions.json` |
+| 4-Way Tally (`2026-12-14`) | `15` Startups · `7` Investors · `29` Events · `21` Resources (`72` score) · `3` Sponsors · `1` Mentor | Live [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
 | MCP & Discovery | [`genomebasin.co/mcp`](https://genomebasin.co/mcp) (`10` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | `site/worker/mcp.ts` |
 
 ## 🧭 Verified Anchors (`9` Total · `8/9` Inside `95 sq mi` Loop)
