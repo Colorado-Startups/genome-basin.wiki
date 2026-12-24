@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.4.0/dist/crests/genome-basin-512.png" alt="Genome Basin crest: a dawn unicorn" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/genome-basin-512.png" alt="Genome Basin crest: a dawn unicorn" width="96">
 
 # Genome Basin Wiki
 
@@ -82,6 +82,7 @@ flowchart LR
 
 | Milestone | PRs / Issues | Outcome |
 | --- | --- | --- |
+| Hero Agents Rename & `brand@v5.10.0` | [`PR #21`](https://github.com/Colorado-Startups/genome-basin/pull/21) (`a745059`, Board `#24` `Done`) | Pinned `brand@v5.10.0` crest and Decision 147 Hero Agents disclosure; redeployed `genome-basin-site` from `website@94fa1658` (`2026-12-24`) |
 | `95 sq mi` Boundary Expansion | [`website#256`](https://github.com/Colorado-Startups/website/pull/256) · [`genome-basin#13`](https://github.com/Colorado-Startups/genome-basin/pull/13) | Expanded loop to `I-70 · I-225 · I-25 · US-285 · CO-95 · W Colfax · Broadway · Brighton` (`95 sq mi`, `1x` SV, `8/9` anchors inside) |
 | DNSSEC Active Verification | [`#2`](https://github.com/Colorado-Startups/genome-basin/issues/2) | Confirmed live `DS` & `RRSIG` records on `genomebasin.co` & `biosciencebasin.co` (`2026-12-11`) |
 | Astro 7 Site & `/mcp` Launch | [`PR #10`](https://github.com/Colorado-Startups/genome-basin/pull/10) · [`#7`](https://github.com/Colorado-Startups/genome-basin/issues/7) | Launched `7` routes, `10` read-only MCP tools, `3` `.well-known` files & `9` anchors on `genomebasin.co` |
